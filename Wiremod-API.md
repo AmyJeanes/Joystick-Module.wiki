@@ -9,13 +9,13 @@ state as well as retrieve control data and other information. Beware of the E2 [
 |           Class methods           | Out | Description |
 |:----------------------------------|:---:|:------------|
 |![image][ref-e]:`joystickAxisCount`(![image][ref-n])|![image][ref-n]|Returns the player enumerator axes count|
-|![image][ref-e]:`joystickAxisData`()|![image][ref-r]|Returns the player axes data structure|
-|![image][ref-e]:`joystickButtonCount`(![image][ref-n])|![image][ref-n]|Returns the player buttons count|
-|![image][ref-e]:`joystickButtonData`()|![image][ref-r]|Returns the player enumerator buttons data structure|
+|![image][ref-e]:`joystickAxisData`()|![image][ref-r]|Returns the player axes data array|
+|![image][ref-e]:`joystickButtonCount`(![image][ref-n])|![image][ref-n]|Returns the player enumerator buttons count|
+|![image][ref-e]:`joystickButtonData`()|![image][ref-r]|Returns the player buttons data array|
 |![image][ref-e]:`joystickCount`()|![image][ref-n]|Returns the player enumenators count|
 |![image][ref-e]:`joystickName`(![image][ref-n])|![image][ref-s]|Returns the player enumerator name|
 |![image][ref-e]:`joystickPOVCount`(![image][ref-n])|![image][ref-n]|Returns the player enumerator `POV` count|
-|![image][ref-e]:`joystickPOVData`()|![image][ref-r]|Returns the player `POV` data structure|
+|![image][ref-e]:`joystickPOVData`()|![image][ref-r]|Returns the player `POV` data array|
 |![image][ref-e]:`joystickSetActive`(![image][ref-n],![image][ref-n])||Toggles the player enumerator active stream state|
 
 |    General functions    | Out | Description |
