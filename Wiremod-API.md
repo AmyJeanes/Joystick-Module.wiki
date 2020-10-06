@@ -1,25 +1,27 @@
 ### What does this extension do?
+
 The [wiremod][ref_wiremod] [Lua][ref_lua] extension [`joystick`][ref_joy] is designed to be used with [`Wire Expression2`][ref_exp2]
 in mind and implements general functions for manipulating given [player][ref_entity] [class][ref_class_oop] joystick
-state as well as retrieve control data and other information. Beware of the E2 [preformance][ref_perfe2] though.
+state as well as retrieve control data and other information. Beware of the E2 [performance][ref_perfe2] though.
 
 ### What is the [wiremod][ref_wiremod] [`Joystick`][ref_joy] API then?
+
 |           Class methods           | Out | Description |
 |:----------------------------------|:---:|:------------|
-|![image][ref-e]:`joystickAxisCount`(![image][ref-n])|![image][ref-n]|Returns the player enumenator axes count|
-|![image][ref-e]:`joystickAxisData`(![image][ref-xxx])|![image][ref-r]|Returns the player axes data structure|
+|![image][ref-e]:`joystickAxisCount`(![image][ref-n])|![image][ref-n]|Returns the player enumerator axes count|
+|![image][ref-e]:`joystickAxisData`()|![image][ref-r]|Returns the player axes data structure|
 |![image][ref-e]:`joystickButtonCount`(![image][ref-n])|![image][ref-n]|Returns the player buttons count|
-|![image][ref-e]:`joystickButtonData`(![image][ref-xxx])|![image][ref-r]|Returns the player enumenator buttons data structure|
-|![image][ref-e]:`joystickCount`(![image][ref-xxx])|![image][ref-n]|Returns the player enumenators count|
-|![image][ref-e]:`joystickName`(![image][ref-n])|![image][ref-s]|Returns the player enumenator name|
-|![image][ref-e]:`joystickPOVCount`(![image][ref-n])|![image][ref-n]|Returns the player enumenator `POV` count|
-|![image][ref-e]:`joystickPOVData`(![image][ref-xxx])|![image][ref-r]|Returns the player `POV` data structure|
-|![image][ref-e]:`joystickSetActive`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Toggles the player enumenator active stream state|
+|![image][ref-e]:`joystickButtonData`()|![image][ref-r]|Returns the player enumerator buttons data structure|
+|![image][ref-e]:`joystickCount`()|![image][ref-n]|Returns the player enumenators count|
+|![image][ref-e]:`joystickName`(![image][ref-n])|![image][ref-s]|Returns the player enumerator name|
+|![image][ref-e]:`joystickPOVCount`(![image][ref-n])|![image][ref-n]|Returns the player enumerator `POV` count|
+|![image][ref-e]:`joystickPOVData`()|![image][ref-r]|Returns the player `POV` data structure|
+|![image][ref-e]:`joystickSetActive`(![image][ref-n],![image][ref-n])||Toggles the player enumerator active stream state|
 
 |    General functions    | Out | Description |
 |:------------------------|:---:|:------------|
-|`joystickRefresh`(![image][ref-xxx])|![image][ref-xxx]|Refreshes the player internal joystick state|
-|`joystickSetActive`(![image][ref-n],![image][ref-n])|![image][ref-xxx]|Toggles the `E2` chip entity enumenator active stream state|
+|`joystickRefresh`()||Refreshes the player internal joystick state|
+|`joystickSetActive`(![image][ref-n],![image][ref-n])||Toggles the `E2` chip entity enumerator active stream state|
 
 [ref-a]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-a.png
 [ref-b]: https://raw.githubusercontent.com/dvdvideo1234/ZeroBraineProjects/master/ExtractWireWiki/types/type-b.png
