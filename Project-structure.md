@@ -35,7 +35,7 @@
 `╠═══`[`install.bat`][ref-34-install.bat] [839B]  
 `╠═══`[`install.sh`][ref-35-install.sh] [1kB]  
 `╠═══`[`lua`][ref-36-lua] --> Contains all GLua sub-addons files  
-`║   ╚═══`[`bin`][ref-37-bin] --> Keeps all binary modules ass `*.dll` or `*.s` files  
+`║   ╚═══`[`bin`][ref-37-bin] --> Keeps all binary modules as `*.dll` or `*.s` files  
 `║       ╠═══`[`gmcl_joystick_linux.dll`][ref-38-gmcl%5Fjoystick%5Flinux.dll] [29kB]  
 `║       ╠═══`[`gmcl_joystick_linux64.dll`][ref-39-gmcl%5Fjoystick%5Flinux64.dll] [34kB]  
 `║       ╠═══`[`gmcl_joystick_win32.dll`][ref-40-gmcl%5Fjoystick%5Fwin32.dll] [20kB]  
